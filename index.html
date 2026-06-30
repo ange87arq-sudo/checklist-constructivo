@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🏗️ Checklist Constructivo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ENCABEZADO -->
+    <header>
+        <h1>🏗️ Lista de Verificación Constructiva</h1>
+        <div id="progreso-container">
+            <span id="texto-progreso">Progreso: 0%</span>
+            <div id="barra-progreso">
+                <div id="barra-relleno"></div>
+            </div>
+        </div>
+    </header>
+
+    <!-- FORMULARIO PARA AGREGAR TAREAS -->
+    <section id="agregar-tarea">
+        <h2>➕ Agregar Nueva Tarea</h2>
+        <div class="form-group">
+            <input type="text" id="nombre-tarea" placeholder="Nombre de la tarea (ej: Cimentación)">
+            <select id="categoria-tarea">
+                <option value="cimentacion">🏚️ Cimentación</option>
+                <option value="estructura">🏛️ Estructura</option>
+                <option value="mamposteria">🧱 Mampostería</option>
+                <option value="instalaciones">⚡ Instalaciones</option>
+                <option value="acabados">🎨 Acabados</option>
+                <option value="otros">📦 Otros</option>
+            </select>
+            <button onclick="agregarTarea()">Agregar Tarea</button>
+        </div>
+    </section>
+
+    <!-- LISTA DE TAREAS -->
+    <section id="lista-tareas">
+        <h2>📋 Tareas del Proyecto</h2>
+        <div id="contenedor-tareas">
+            <!-- Las tareas se generan con JavaScript -->
+        </div>
+    </section>
+
+    <!-- MODAL PARA VER FOTOS -->
+    <div id="modal-foto" class="modal oculto">
+        <div class="modal-contenido">
+            <span onclick="cerrarModal()" class="cerrar">✖</span>
+            <img id="foto-ampliada" src="" alt="Foto de evidencia">
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
